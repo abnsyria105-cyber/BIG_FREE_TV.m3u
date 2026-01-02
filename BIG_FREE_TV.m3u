@@ -1,0 +1,81 @@
+#EXTM3U
+
+############################
+# 📺 قنوات عربية
+############################
+
+#EXTINF:-1,Al Jazeera Arabic
+https://live-hls-web-aja.getaj.net/AJA/01.m3u8
+
+#EXTINF:-1,Al Jazeera Mubasher
+https://live-hls-web-ajm.getaj.net/AJM/01.m3u8
+
+#EXTINF:-1,Al Arabiya
+https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
+
+#EXTINF:-1,France 24 Arabic
+https://static.france24.com/live/F24_AR_LO_HLS/live_web.m3u8
+
+#EXTINF:-1,DW Arabic
+https://dwstream5-lh.akamaihd.net/i/dwstream5_live@124540/index_1_av-p.m3u8
+
+
+############################
+# 🌍 قنوات أخبار عالمية
+############################
+
+#EXTINF:-1,BBC World News
+https://vs-cmaf-push-ww-live.akamaized.net/x=3/i=urn:bbc:pips:service:bbc_world_news/pc_hd_abr_v2.m3u8
+
+#EXTINF:-1,CNBC
+https://edge1.iptv.org/live/cnbc/index.m3u8
+
+#EXTINF:-1,NHK World
+https://nhkwlive-xjp.webcdn.stream.ne.jp/hls/live/2003458/nhkwlive-xjp/index.m3u8
+
+
+############################
+# 🎬 أفلام ومسلسلات مجانية
+############################
+
+#EXTINF:-1,Pluto TV Movies
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5c12fe491c932b67bd8e3d4a/master.m3u8
+
+#EXTINF:-1,Pluto TV Action
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f7791b8372da90007fd45e3/master.m3u8
+
+#EXTINF:-1,Rakuten TV Free
+https://rakuten-tv-live.amagi.tv/hls/amagi_hls_data_rakuten-tv-rakutentvcz/CDN/playlist.m3u8
+
+
+############################
+# 👶 قنوات أطفال
+############################
+
+#EXTINF:-1,Pluto TV Kids
+https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5f4d3c6d5f4b000007f2c5e1/master.m3u8
+
+#EXTINF:-1,Rakuten Kids
+https://rakuten-tv-live.amagi.tv/hls/amagi_hls_data_rakuten-tv-rakutentvkids/CDN/playlist.m3u8
+
+
+############################
+# ⚽ رياضة مجانية
+############################
+
+#EXTINF:-1,Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1,FIFA+
+https://ott-linear.fifa.com/linear/hls/primary/master.m3u8
+
+
+############################
+# 📚 وثائقي
+############################
+
+#EXTINF:-1,NASA TV
+https://ntv1.movetv.com/live/ntv1/playlist.m3u8
+
+#EXTINF:-1,RT Documentary
+https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
